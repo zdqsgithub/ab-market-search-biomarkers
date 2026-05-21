@@ -1,0 +1,7 @@
+interface:
+  display_name: "AB Biomarker Search"
+  short_description: "Fill biomarker research rows in Sheet4"
+  default_prompt: "Use $ab-market-search-biomarkers to research autoimmune markers and fill Sheet4 with source-backed disease, FDA, treatment, and performance fields."
+
+policy:
+  allow_implicit_invocation: true
